@@ -27,6 +27,16 @@ export const restaurantVideos: RestaurantVideo[] = [
     year: "2026",
     tags: ["DJI Air 3", "DJI Avata 360"],
   },
+
+  {
+    title: "Cinematic Fusion | Human Creativity & AI",
+    client: "AI-CHA",
+    category: "Restaurant film",
+    playbackId: "02rzOb500oFHkLMBrB7xR017IeROp00zkcYYxYBSaUtIClk",
+    ratio: "9/16",
+    year: "2026",
+    tags: ["Avata 360", "FPV"],
+  },
   
   {
     title: "360° FPV Walkthrough",
@@ -38,10 +48,10 @@ export const restaurantVideos: RestaurantVideo[] = [
     tags: ["Avata 360", "FPV"],
   },
   {
-    title: "Outdoor & Aerial Showcase",
-    client: "Hotel Baywatch",
-    category: "Outdoor film",
-    playbackId: "FcHJFDcQDunGRrp99Zh2oEx000100D0002t1nBWHG9inqUx8",
+    title: "Pan Pacific Sonargaon - Fishmingo Event",
+    client: "Fishmingo",
+    category: "Cinemetic Video",
+    playbackId: "cJXISyZIhJgRgTsg47XGeeFMVE010100gRMTwuwz6gwK44",
     ratio: "16/9",
     year: "2026",
     tags: ["DJI Air 3", "DJI Avata 360"],
