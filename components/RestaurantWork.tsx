@@ -343,7 +343,7 @@ export default function RestaurantWork() {
           />
         </div>
       </Reveal>
-
+//
       {/* Equipment note */}
       <div className="mx-auto mt-16 max-w-6xl px-6">
         <div className="glass rounded-2xl p-5 text-center">
