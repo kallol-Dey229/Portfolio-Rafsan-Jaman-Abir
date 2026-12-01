@@ -73,7 +73,7 @@ export default function Hero() {
               ))}
             </ul>
           </div>
-
+//
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <a
               href="#restaurants"
