@@ -54,7 +54,7 @@ export default function Hero() {
           </p>
 
           <h1 className="ff-head mt-3 text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-            Rafsan Zaman <span className="grad-text">Abir</span>
+            ASH <span className="grad-text">Studio</span>
           </h1>
 
           {/* Fixed skills */}
@@ -130,8 +130,8 @@ export default function Hero() {
               style={{ background: "var(--bg2)", borderColor: "var(--border)" }}
             >
               <Image
-                src="/images/abir_img.PNG"
-                alt="Portrait of Rafsan Zaman Abir"
+                src="/images/ash.jpeg"
+                alt="Portrait of ASH Studio"
                 width={900}
                 height={1200}
                 priority

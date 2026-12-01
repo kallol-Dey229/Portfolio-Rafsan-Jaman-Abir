@@ -58,7 +58,7 @@ export default function Header() {
     <header className="fixed left-0 top-4 z-50 w-full px-4">
       <div className="glass mx-auto flex max-w-4xl items-center justify-between rounded-full px-5 py-2.5 shadow-xl shadow-black/20">
         <a href="#top" className="ff-head text-lg font-bold">
-          R<span className="grad-text">Z</span>
+          AS<span className="grad-text">H</span>
         </a>
 
         <nav className="ff-mono hidden gap-1 text-[12.5px] md:flex">

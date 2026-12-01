@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 import SectionTitle from "./SectionTitle";
 
 const stats = [
-  { value: 20, suffix: "+", label: "Videos edited" },
+  { value: 250, suffix: "+", label: "Videos edited" },
   { value: 4, suffix: "K", label: "Delivery resolution" },
   { value: 2, suffix: "", label: "Drones in the kit" },
   { value: 2, suffix: "+", label: "Years behind the lens", },
@@ -65,14 +65,10 @@ export default function About() {
 
               <div className="c-muted space-y-4 text-[16.5px] leading-relaxed">
                 <p>
-                  I&apos;m a video editor and aerial filmmaker. I fly the DJI Avata 360 and DJI Air 3 to capture
-                  footage with real motion and scale, then shape it into edits with a clear rhythm, a consistent
-                  look and a reason for every cut.
+                  We are a creative team of video editors and aerial filmmakers, bringing stories to life through movement, perspective, and visual storytelling. From dynamic aerial shots captured with the DJI Avata 360 and DJI Air 3 to carefully crafted edits, we combine technical precision with creative direction to create visuals that have rhythm, a distinct look, and purpose behind every frame.
                 </p>
                 <p>
-                  I care about the whole pipeline: planning the shot, flying it safely, and finishing it with
-                  color, sound and pacing that make people watch to the end. I&apos;m open to freelance work,
-                  collaborations and full-time roles.
+                  As a team, we care about every stage of the creative process — from planning each shot and capturing it safely to shaping the final edit with thoughtful color grading, sound design, and pacing. We work together to turn raw footage into engaging visual experiences, where every movement, frame, and cut has a purpose. We're always open to freelance projects, creative collaborations, and long-term partnerships with brands and businesses.
                 </p>
               </div>
 

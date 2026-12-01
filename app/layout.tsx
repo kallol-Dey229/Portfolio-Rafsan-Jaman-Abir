@@ -7,10 +7,10 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "Rafsan Zaman Abir — Video Editor & Cinematographer",
+  title: "ASH Studio",
   description:
-    "Portfolio of Rafsan Zaman Abir, a Professional Video Editor & Cinematographer",
-  keywords: ["Rafsan Zaman Abir", "Video Editor", "Cinematographer", "Portfolio"],
+    "Portfolio of ASH Studio, a Professional Video Editor & Cinematography production",
+  keywords: ["ASH Studio", "Video Editor", "Cinematographer", "Portfolio"],
 };
 
 const themeScript = `

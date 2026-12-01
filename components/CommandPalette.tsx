@@ -24,7 +24,7 @@ export default function CommandPalette() {
     { label: "Go to Contact", hint: "Section", run: () => go("contact") },
     { label: "Toggle light / dark theme", hint: "Action", run: () => window.dispatchEvent(new Event("toggle-theme")) },
     { label: "Send me an email", hint: "Action", run: () => (window.location.href = "mailto:rafsan.zaman.pro@gmail.com") },
-    { label: "Open Instagram", hint: "Link", run: () => open("https://www.instagram.com/rafsan_zaman_abir") },
+    { label: "Open Instagram", hint: "Link", run: () => open("https://www.instagram.com/ASH_Studio") },
     { label: "Open Facebook", hint: "Link", run: () => open("https://www.facebook.com/share/1NESxLrUj2/?mibextid=wwXIfr") },
   ],
   []
