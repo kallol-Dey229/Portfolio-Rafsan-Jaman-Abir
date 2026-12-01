@@ -43,7 +43,7 @@ export default function About() {
   return (
     <section id="about" className="relative py-24">
       <div className="mx-auto max-w-6xl px-6">
-        <SectionTitle eyebrow="About me" title="I shoot from the sky and tell the story in the cut" />
+        <SectionTitle eyebrow="About us" title="We shoot from the sky and tell the story in the cut" />
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {/* Bio card, styled like a viewfinder */}
@@ -142,7 +142,7 @@ export default function About() {
           <Reveal className="md:col-span-3">
             <div className="glass rounded-3xl p-8">
               <div className="flex items-center justify-between">
-                <p className="ff-mono c-muted text-[11px] uppercase tracking-[0.2em]">My workflow</p>
+                <p className="ff-mono c-muted text-[11px] uppercase tracking-[0.2em]">Our workflow</p>
                 <p className="ff-mono c-muted text-[11px] uppercase tracking-wider">Timeline 01</p>
               </div>
 

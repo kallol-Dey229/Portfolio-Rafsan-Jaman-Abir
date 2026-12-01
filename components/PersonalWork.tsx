@@ -73,7 +73,7 @@ export default function PersonalWork() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <SectionTitle eyebrow="Personal work" title="Things I shoot for myself" />
+            <SectionTitle eyebrow="Personal work" title="Things We Create for Ourselves" />
           </div>
           <div className="flex flex-wrap gap-2">
             {filters.map((f) => (
