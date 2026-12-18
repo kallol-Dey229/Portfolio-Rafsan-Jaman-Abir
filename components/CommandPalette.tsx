@@ -18,6 +18,7 @@ export default function CommandPalette() {
     { label: "Go to Home", hint: "Section", run: () => go("top") },
     { label: "Go to About", hint: "Section", run: () => go("about") },
     { label: "Go to Restaurant work", hint: "Section", run: () => go("restaurants") },
+    { label: "Go to Other work", hint: "Section", run: () => go("other-work") },
     { label: "Go to Personal work", hint: "Section", run: () => go("personal-work") },
     { label: "Go to Before / After", hint: "Section", run: () => go("before-after") },
     { label: "Go to Education", hint: "Section", run: () => go("education") },

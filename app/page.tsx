@@ -7,6 +7,7 @@ import CommandPalette from "@/components/CommandPalette";
 import RestaurantWork from "@/components/RestaurantWork";
 import PersonalWork from "@/components/PersonalWork";
 import BeforeAfter from "@/components/Beforeafter";
+import OtherWork from "@/components/OtherWork";
 
 
 
@@ -19,6 +20,7 @@ export default function Home() {
       <main>
         <Hero />
         <RestaurantWork />
+        <OtherWork />
         <PersonalWork />
         <BeforeAfter />
         <About />
