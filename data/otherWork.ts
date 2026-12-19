@@ -20,8 +20,7 @@ export const otherServices = [
   "Sound design",
 ];
 
-// Entries whose playbackId starts with "REPLACE" are hidden automatically.
-// Paste your real Mux playback IDs and the section appears.
+// 
 export const otherVideos: OtherVideo[] = [
   {
     title: "Collection Showcase",
