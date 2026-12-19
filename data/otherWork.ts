@@ -20,7 +20,7 @@ export const otherServices = [
   "Sound design",
 ];
 
-// 
+
 export const otherVideos: OtherVideo[] = [
   {
     title: "Collection Showcase",
